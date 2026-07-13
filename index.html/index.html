@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Site 3</title>
+<link rel="stylesheet" href="main.css">
+<style>
+    #wrapper {
+        margin-top: 80px;
+        margin-bottom: 80px;
+    }
+    body > header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        z-index: 1000;
+        background-color: #735723;
+        color: white;
+        display: flex;
+        flex-direction: columm;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 3px 8px rgba (0,0,0,0.2);
+    }
+    body > header h1 {
+        margin: 0; 
+        font-size: 36px;
+        letter-spacing: 1px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    body > header::after {
+        font-size: 16px; 
+        margin-top: 16px;
+        letter-spacing: 1px;
+    }
+    .button {
+        display: inline-block;
+        background-color: #5d490a;
+        caret-color: white;
+        text-decoration: none;
+        border-radius: 1px;
+        font-weight: bold;
+        font-size: 11pt;
+    }
+    .iframe {
+        border: none;
+        align-items: center;
+    }
+    footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            height: 80px;
+            width: 100%;
+            background: rgb(85, 78, 37);
+            color: white;
+            font-size: 11pt;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            box-sizing: border-box;
+            z-index: 1000;
+
+        }
+        .footer-links a {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-direction: row;
+            color: white;
+            text-decoration: underline;
+        }
+        footer small {
+            color: white;
+        }
+</style>
+</head>
+<body>
+<header>
+    <h1>Madison Dinges' Portfolio</h1>
+</header>
+<div id="wrapper">
+    <h3>Technical Writer | Editor</h3>
+<ul>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+<section id="about">
+    <h2>About Me</h2>
+        <figure>
+            <img src="Portrait Headshot.jpeg" alt="Madison Dinges smiling warmly at the camera wearing a tan cable-knit sweater with black camisole underneath and gold hoop earrings, against a neutral blue-gray background. Her expression is friendly and approachable." width="300" height="300"><br>
+            <figcaption>Photo of Madison Dinges</figcaption>
+        </figure>
+    <p>
+        My name is Madison Dinges and I am a senior at George Mason University majoring in English with a concentration in Writing and Rhetoric and a minor in Professional and Technical Writing. This portfolio website represents my academic work, leadership experience, and professional accomplishments. 
+    </p>
+    <p>
+        Throughout my time at George Mason, I have developed strong <em>writing, editing, and communication</em> skills through coursework, internships, and leadership opportunites. I enjoy creating clear, engaging content and collaborating with others to produce meaningful work. 
+    </p>
+    <P>
+        <a href="./Madison Dinges Resume.pdf" target="_blank" rel="noopener noreferrer" class="button">Madison Dinges Resume</a>
+    </P>
+</section>
+<section id="portfolio">
+<h2>Portfolio</h2>
+<p>
+    My portfolio represents <em>technical documentation, editorial writing, journalism, and leadership experience</em> I have completed through coursework, an internship, and student organizations. Each section demonstrates my journey as a writer and editor.   
+</p>
+
+<h4>Writing Samples</h4>
+<p>
+    I have had the opportunity to be apart of a women's publication club at George Mason University publishing <strong>over 30 articles</strong> that reflect the mindset of women and navigating college and the real-world. In addition, I interned at <i>ENSPIRE Magazine</i> where I wrote impactful articles based off of interviews I conducted and events happening around the world. My writing focuses on <strong>audience-centered communication</strong> and <strong>women empowerment</strong>.
+</p>
+<p>
+    <a class="button" href="Skills and Experience.html">View Samples</a>
+</p>
+<h4>Education</h4>
+<p>
+    My education focuses on technical communication and professional writing. Through projects in <b>ENGH 487</b> and <b>ENGH 488</b>, I developed experience writing technical documentations, specifically memo reports and research-based proposals. 
+</p>
+<p>
+    <a class="button" href="Education.html">Education Continued</a>
+</p>
+
+<h4>Work Experience</h4>
+<p>
+    My professional experience includes <em>customer service</em> and <em>magazine publishing</em>. These roles have strengthened my communication and organization skills that attribute to my growth in leadership skills.
+<p>
+    <a class="button" href="Work Experience .html">Work Experience Continued</a>
+</p>
+</section>
+<section id="contact">
+        <header>
+            <h2>Contact</h2>
+        </header>
+<form method="post" action="#">
+    <div class="row">
+        <div class="col-6 col-12-mobile">
+            <input type="text" name="name" placeholder="Name">
+        </div>
+        <div class="col-6 col-12-mobile">
+            <input type="text" name="email" placeholder="Email">
+        </div>
+        <div class="col-12">
+            <textarea name="message" placeholder="Message"></textarea>
+        </div>
+        <div class="col-12">
+            <input type="submit" value="Send Message">
+        </div>
+    </div>
+</form>
+</div>
+</section>
+</div>
+</div>
+<footer>
+    <small class="copyright">
+    &copy; All rights reserved. Created by Madison Dinges. Site last updated: July 12, 2026</small>
+    <div class="footer-links">
+            <small><a href="https://www.linkedin.com/in/madison-dinges/"
+        target="_blank"
+        rel="noopener noreferrer">Visit My LinkedIn</a></small>
+        <a href="mailto:madisondinges@gmail.com">madisondinges@gmail.com</a>
+    </div>
+</footer>
+</body>
+</html>
